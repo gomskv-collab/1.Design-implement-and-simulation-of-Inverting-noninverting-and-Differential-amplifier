@@ -73,39 +73,51 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1526" height="1174" alt="image" src="https://github.com/user-attachments/assets/3fdde2fe-5871-4def-ba18-35131bf5a5ce" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1410" height="792" alt="image" src="https://github.com/user-attachments/assets/0b993258-47b0-44c4-8548-deb5412d8977" />
 
 
   **MODEL GRAPH:**
+   <img width="590" height="999" alt="image" src="https://github.com/user-attachments/assets/dfa87e86-d046-4a7f-8419-d268c672dd44" />
+
 
 
   **TABULATION:**
- 
+ <img width="1600" height="743" alt="image" src="https://github.com/user-attachments/assets/69f217f5-b5b2-4251-a0ea-9aea73882776" />
+
 
 **MODEL CALCULATION:**
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/fe0b316e-6474-45d0-938d-29123920f72f" />
 
 
   **MODEL GRAPH:**
+<img width="599" height="1057" alt="image" src="https://github.com/user-attachments/assets/615d919e-fc2d-4851-aaab-147e7b64d4dd" />
+
 
 
   **TABULATION:**
+z<img width="1600" height="617" alt="image" src="https://github.com/user-attachments/assets/173f9970-307e-48ab-b3f7-88b7c9c588ba" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1416" height="754" alt="image" src="https://github.com/user-attachments/assets/732042d0-2a6e-4b31-8581-b7eb21d8a14a" />
 
 
   **MODEL GRAPH:**
+<img width="1237" height="1600" alt="image" src="https://github.com/user-attachments/assets/8e7ea6a2-51aa-4b3c-aed4-5766724b36e2" />
 
 
   **TABULATION:**
+ r<img width="770" height="1388" alt="image" src="https://github.com/user-attachments/assets/51c8bca3-9339-49fd-86bb-2c831bc2b81d" />
 
 **LT-SPICE Tool:PROCEDURE:**
-•	Double click on LT-Spice icon.
+•	Double click on LT-S   pice icon.
 •	New schematic window open.
 •	Pick and paste the required component from the library and draw the circuit diagram .
 •	Complete the connection.
