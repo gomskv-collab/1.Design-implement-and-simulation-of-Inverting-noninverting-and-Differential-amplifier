@@ -77,32 +77,39 @@ Choose R1 = 1kΩ, Rf=10kΩ
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
 
+<img width="759" height="1600" alt="image" src="https://github.com/user-attachments/assets/8643792c-c7d3-4a6e-ab5d-5731aa8fafdd" />
 
   **MODEL GRAPH:**
 
+<img width="1185" height="1600" alt="image" src="https://github.com/user-attachments/assets/3f014c7d-b4bb-4ffe-8687-868536a05d75" />
 
   **TABULATION:**
- 
+ <img width="450" height="1600" alt="image" src="https://github.com/user-attachments/assets/a442cb8a-9e39-4862-8fcb-5aa80bfd8967" />
+
 
 **MODEL CALCULATION:**
+<img width="812" height="1600" alt="image" src="https://github.com/user-attachments/assets/de0cf12f-7a5b-40f4-ad41-72ab58c712ec" />
 
 **NON INVERTING AMPLIFIER:**
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM** &   **TABULATION:**
+<img width="1013" height="1600" alt="image" src="https://github.com/user-attachments/assets/f11ef5c3-5092-4490-83f2-32521ab8e15c" />
 
 
   **MODEL GRAPH:**
 
-
-  **TABULATION:**
+<img width="1142" height="1600" alt="image" src="https://github.com/user-attachments/assets/e9a73396-3941-40dc-8857-cc124c0310c8" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1101" alt="image" src="https://github.com/user-attachments/assets/36689f0d-490a-47e0-a644-3eb0fe458720" />
 
 
   **MODEL GRAPH:**
 
+<img width="1209" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0dc31f7-a73d-475f-a1d2-0ea5939570a8" />
 
   **TABULATION:**
+<img width="1600" height="776" alt="image" src="https://github.com/user-attachments/assets/fc74e749-6bec-4e85-9ea0-90488f843d87" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -115,7 +122,10 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+  <img width="962" height="1600" alt="image" src="https://github.com/user-attachments/assets/b45b5bc3-c4e4-4c84-9e58-bc5d4006572a" />
+<img width="935" height="1600" alt="image" src="https://github.com/user-attachments/assets/76404289-f1e2-4d37-91b4-40436532bd2b" />
+<img width="919" height="1600" alt="image" src="https://github.com/user-attachments/assets/21b1eda9-278e-436e-87e5-414d12134486" />
+
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
